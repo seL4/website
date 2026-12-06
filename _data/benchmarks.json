@@ -66,8 +66,8 @@
         "clock": "1.0 GHz",
         "compiler": "arm-linux-gnueabi-gcc GNU 14.2.0",
         "irq": [
-          736,
-          23
+          732,
+          19
         ],
         "call": [
           373,
@@ -79,15 +79,15 @@
         ],
         "notify": [
           941,
-          12
+          11
         ],
         "call_fpu": [
-          477,
+          478,
           3
         ],
         "reply_fpu": [
-          453,
-          2
+          454,
+          3
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DAARCH32=TRUE -DPLATFORM=sabre"
       },
@@ -100,28 +100,28 @@
         "clock": "3.4 GHz",
         "compiler": "gcc GNU 14.2.0",
         "irq": [
-          1753,
+          1771,
           52
         ],
         "call": [
-          785,
-          2
+          786,
+          6
         ],
         "reply": [
-          646,
-          7
+          648,
+          2
         ],
         "notify": [
-          1540,
-          12
+          1551,
+          11
         ],
         "call_fpu": [
           832,
           12
         ],
         "reply_fpu": [
-          824,
-          9
+          826,
+          10
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DPLATFORM=x86_64"
       },
@@ -135,16 +135,16 @@
         "clock": "3.4 GHz",
         "compiler": "gcc GNU 14.2.0",
         "irq": [
-          1681,
+          1718,
           58
         ],
         "call": [
-          745,
-          22
+          744,
+          24
         ],
         "reply": [
-          597,
-          3
+          598,
+          2
         ],
         "notify": [
           754,
@@ -152,11 +152,11 @@
         ],
         "call_fpu": [
           807,
-          2
+          3
         ],
         "reply_fpu": [
-          832,
-          3
+          830,
+          2
         ],
         "build_command": "init-build.sh -DKernelSkimWindow=FALSE -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DPLATFORM=x86_64"
       },
@@ -169,8 +169,8 @@
         "clock": "1.9 GHz",
         "compiler": "aarch64-linux-gnu-gcc GNU 14.2.0",
         "irq": [
-          879,
-          5
+          878,
+          2
         ],
         "call": [
           419,
@@ -182,7 +182,7 @@
         ],
         "notify": [
           1068,
-          13
+          15
         ],
         "call_fpu": [
           601,
@@ -203,28 +203,28 @@
         "clock": "1.5 GHz",
         "compiler": "riscv64-unknown-elf-gcc GNU 14.2.0",
         "irq": [
-          973,
-          48
+          987,
+          85
         ],
         "call": [
-          717,
-          88
+          733,
+          95
         ],
         "reply": [
-          781,
-          119
+          775,
+          88
         ],
         "notify": [
-          1193,
-          3
+          1184,
+          4
         ],
         "call_fpu": [
-          805,
-          40
+          828,
+          94
         ],
         "reply_fpu": [
-          843,
-          15
+          870,
+          118
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=FALSE -DFAULT=FALSE -DITERATIONS=5 -DRISCV64=TRUE -DPLATFORM=hifive"
       }
@@ -239,28 +239,28 @@
         "clock": "1.0 GHz",
         "compiler": "arm-linux-gnueabi-gcc GNU 14.2.0",
         "irq": [
-          963,
-          15
+          975,
+          16
         ],
         "call": [
-          351,
-          16
+          352,
+          17
         ],
         "reply": [
           390,
-          7
+          5
         ],
         "notify": [
-          1312,
-          16
+          1322,
+          17
         ],
         "call_fpu": [
-          451,
-          16
+          458,
+          21
         ],
         "reply_fpu": [
-          493,
-          7
+          487,
+          4
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DAARCH32=TRUE -DPLATFORM=sabre -DMCS=TRUE"
       },
@@ -273,28 +273,28 @@
         "clock": "3.4 GHz",
         "compiler": "gcc GNU 14.2.0",
         "irq": [
-          2026,
-          58
+          2062,
+          49
         ],
         "call": [
           794,
           2
         ],
         "reply": [
-          667,
-          9
+          665,
+          7
         ],
         "notify": [
-          1814,
+          1816,
           13
         ],
         "call_fpu": [
-          836,
-          12
+          829,
+          11
         ],
         "reply_fpu": [
-          839,
-          11
+          840,
+          12
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DPLATFORM=x86_64 -DMCS=TRUE"
       },
@@ -308,27 +308,27 @@
         "clock": "3.4 GHz",
         "compiler": "gcc GNU 14.2.0",
         "irq": [
-          2027,
-          63
+          2024,
+          65
         ],
         "call": [
-          769,
+          768,
           29
         ],
         "reply": [
-          660,
+          657,
           3
         ],
         "notify": [
           1062,
-          10
+          14
         ],
         "call_fpu": [
-          835,
+          831,
           3
         ],
         "reply_fpu": [
-          895,
+          893,
           3
         ],
         "build_command": "init-build.sh -DKernelSkimWindow=FALSE -DMCS=TRUE -DFASTPATH=TRUE -DHARDWARE=TRUE -DFAULT=TRUE -DITERATIONS=5 -DPLATFORM=x86_64"
@@ -342,8 +342,8 @@
         "clock": "1.9 GHz",
         "compiler": "aarch64-linux-gnu-gcc GNU 14.2.0",
         "irq": [
-          1029,
-          2
+          1028,
+          1
         ],
         "call": [
           434,
@@ -354,8 +354,8 @@
           0
         ],
         "notify": [
-          1139,
-          8
+          1134,
+          4
         ],
         "call_fpu": [
           607,
@@ -376,32 +376,32 @@
         "clock": "1.5 GHz",
         "compiler": "riscv64-unknown-elf-gcc GNU 14.2.0",
         "irq": [
-          3662,
-          314
+          3408,
+          316
         ],
         "call": [
-          776,
-          68
+          733,
+          61
         ],
         "reply": [
           809,
-          36
+          32
         ],
         "notify": [
-          3934,
-          91
+          3942,
+          100
         ],
         "call_fpu": [
-          852,
-          101
+          830,
+          60
         ],
         "reply_fpu": [
-          916,
-          38
+          922,
+          48
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=FALSE -DFAULT=FALSE -DITERATIONS=5 -DRISCV64=TRUE -DPLATFORM=hifive -DMCS=TRUE"
       }
     ]
   },
-  "sha": "3fdb8ade"
+  "sha": "0126e2e1"
 }
