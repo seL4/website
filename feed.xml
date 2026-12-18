@@ -10,7 +10,51 @@
   <description>News feed about seL4, the seL4 Foundation, and the seL4 ecosystem.</description>
   <link rel="alternate">https://sel4.systems/news/</link>
   <link rel="self">https://sel4.systems/feed.xml</link>
-  <updated>Wed, 25 Nov 2026 00:00:00 +0000</updated>
+  <updated>Fri, 18 Dec 2026 00:00:00 +0000</updated>
+  <rights>Copyright 2026 seL4 Foundation</rights>
+  <entry>
+    <title>The seL4 proofs are robust</title>
+    <link rel="alternate" type="text/html" href="https://sel4.systems/news/2026.html"/>
+    <id>https://sel4.systems/news/2026.html</id>
+    <published>Fri, 18 Dec 2026 00:00:00 +0000</published>
+    <updated>Fri, 18 Dec 2026 00:00:00 +0000</updated>
+    <content type="html">
+      &lt;p&gt;The seL4 proofs are &lt;a href=&quot;https://github.com/seL4/l4v/&quot;&gt;public&lt;/a&gt; for anyone to use and experiment with. This also
+means people will try to find mistakes. We welcome and encourage such
+experiments, because they can only make the proofs stronger, but sometimes these
+efforts lead to blog post headlines that sound alarming.&lt;/p&gt;
+
+&lt;p&gt;There is no need to be alarmed.&lt;/p&gt;
+
+&lt;p&gt;A recent blog post talks about problems in the seL4 proofs. These are
+&lt;em&gt;potential&lt;/em&gt; problems for other settings, not actual problems in the seL4
+setting. The security and assurance of seL4 and the validity of the seL4 proofs
+are entirely unaffected.&lt;/p&gt;
+
+&lt;p&gt;What happened? Using LLMs, the blog authors found and reported issues, some of
+which could have been fatal in an LLM-generated proof, because LLMs are not
+trustworthy authors. Many of the issues were cosmetic, and most of the others
+are covered by explicitly stated seL4 &lt;a href=&quot;https://sel4.systems/Verification/assumptions.html&quot;&gt;proof assumptions&lt;/a&gt; about machine
+operations and the boot process. The one issue that may sound alarming was about
+the top-level theorem statement being vacuous. In an LLM-generated proof, this
+could have been serious. In seL4, it was fixed with minimal effort, in minimal
+time, and without impact on the validity of the proof.&lt;/p&gt;
+
+&lt;p&gt;If anything, this shows how robust the seL4 proofs are: over a million lines of
+proof were completely unaffected by something that in terms of pure logic sounds
+fatal.&lt;/p&gt;
+
+&lt;p&gt;This is possible because we control how the proofs are constructed. As usual
+when assurance is involved, we are now going further: the verification team is
+in the process of &lt;a href=&quot;https://proofcraft.org/blog/llm-safe-seL4.html&quot;&gt;proving that vacuity cannot occur&lt;/a&gt;. This means the seL4
+proofs will be safe to combine with third-party work, even if that work is
+LLM-generated.&lt;/p&gt;
+
+&lt;p&gt;You can follow along with our &lt;a href=&quot;https://github.com/seL4/l4v/pulls/&quot;&gt;pull requests&lt;/a&gt; as this happens.&lt;/p&gt;
+
+
+    </content>
+  </entry>
   <rights>Copyright 2026 seL4 Foundation</rights>
   <entry>
     <title>Next summit will be in Sydney! Meet its co-chairs</title>
@@ -316,115 +360,6 @@ compatible. The Microkit release comes with new features and has breaking change
 for x86_64 systems.&lt;/p&gt;
 
 &lt;p&gt;Enjoy!&lt;/p&gt;
-
-    </content>
-  </entry>
-  <rights>Copyright 2026 seL4 Foundation</rights>
-  <entry>
-    <title>Panellists for seL4 Summit announced</title>
-    <link rel="alternate" type="text/html" href="https://sel4.systems/news/2026.html#panellists26"/>
-    <id>https://sel4.systems/news/2026.html#panellists26</id>
-    <published>Wed, 22 Jul 2026 00:00:00 +0000</published>
-    <updated>Wed, 22 Jul 2026 00:00:00 +0000</updated>
-    <content type="html">
-      &lt;p&gt;
-  We are very fortunate to welcome five industry leaders to participate at the
-  &lt;a href=&quot;/Summit/2026/&quot;&gt;seL4 Summit 2026&lt;/a&gt;, in a
-  session on &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel&quot;&gt;Certification, Compliance and Policies: enabler or barrier to
-  innovation?&lt;/a&gt;: Darren Cofer, Peter Davies,
-  Jonathan Marshall, June Andronick, and James Sharp. The panel will be moderated by
-  Martin Dehnel-Wild.
-&lt;/p&gt;
-
-&lt;div class=&quot;not-prose&quot;&gt;
-&lt;ul class=&quot;mx-auto mt-20 grid max-w-2xl lg:mx-0 lg:max-w-none
-           grid-cols-2 gap-x-8 gap-y-16 text-center
-           sm:grid-cols-3 md:grid-cols-4
-           
-           &quot;&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-darren&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/images/summit/dcofer-2022-2-small.jpg&quot; alt=&quot;Picture of Darren Cofer&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;Darren Cofer&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://www.collinsaerospace.com&apos;&gt;Collins Aerospace&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-peter&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/images/summit/peter-davies-square.png&quot; alt=&quot;Picture of Peter Davies&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;Peter Davies&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://www.thalesgroup.com/en&apos;&gt;Thales&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-jonathan&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/images/summit/jonathan-square.png&quot; alt=&quot;Picture of Jonathan Marshall&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;Jonathan Marshall&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://www.safeshark.co.uk/&apos;&gt;SafeShark&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-june&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/Foundation/Board/TS-June-square.jpg&quot; alt=&quot;Picture of June Andronick&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;June Andronick&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://proofcraft.systems&apos;&gt;Proofcraft&lt;/a&gt; and &lt;a href=&apos;https://sel4.systems/&apos;&gt;seL4 Foundation&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-james&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/images/summit/james-square.png&quot; alt=&quot;Picture of James Sharp&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;James Sharp&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory&apos;&gt;Defence Science and Technology Laboratory (Dstl)&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-
-&lt;li&gt;
-  
-  &lt;a href=&quot;/Summit/2026/abstracts2026.html#a-panel-martin&quot; class=&quot;text-dark no-underline! hover:underline!&quot;&gt;
-  
-    &lt;img class=&quot;mx-auto h-24 w-24 rounded-full&quot; src=&quot;/images/summit/martin-square.jpg&quot; alt=&quot;Picture of Martin Dehnel-Wild, Kry10&lt;br&gt;(Moderator)&quot;&gt;
-    &lt;p class=&quot;mt-6 text-base font-semibold leading-7 tracking-tight text-dark&quot;&gt;Martin Dehnel-Wild, Kry10&lt;br&gt;(Moderator)&lt;/p&gt;
-  
-  &lt;/a&gt;
-  
-  &lt;p class=&quot;text-sm leading-6 text-light&quot;&gt;&lt;a href=&apos;https://www.kry10.com/&apos;&gt;Kry10&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-
-&lt;/ul&gt;
-
-
-&lt;/div&gt;
 
     </content>
   </entry>
