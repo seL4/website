@@ -203,28 +203,28 @@
         "clock": "1.5 GHz",
         "compiler": "riscv64-unknown-elf-gcc GNU 14.2.0",
         "irq": [
-          982,
-          65
+          989,
+          87
         ],
         "call": [
-          697,
-          35
+          711,
+          41
         ],
         "reply": [
-          776,
-          111
+          796,
+          132
         ],
         "notify": [
-          1180,
-          4
+          1181,
+          3
         ],
         "call_fpu": [
-          808,
-          38
+          822,
+          69
         ],
         "reply_fpu": [
-          840,
-          30
+          834,
+          16
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=FALSE -DFAULT=FALSE -DITERATIONS=5 -DRISCV64=TRUE -DPLATFORM=hifive"
       }
@@ -376,28 +376,28 @@
         "clock": "1.5 GHz",
         "compiler": "riscv64-unknown-elf-gcc GNU 14.2.0",
         "irq": [
-          3419,
+          3431,
           307
         ],
         "call": [
-          740,
-          69
+          765,
+          62
         ],
         "reply": [
-          838,
-          49
+          820,
+          26
         ],
         "notify": [
-          3971,
-          83
+          4005,
+          93
         ],
         "call_fpu": [
-          874,
-          105
+          897,
+          127
         ],
         "reply_fpu": [
-          921,
-          35
+          925,
+          37
         ],
         "build_command": "init-build.sh -DFASTPATH=TRUE -DHARDWARE=FALSE -DFAULT=FALSE -DITERATIONS=5 -DRISCV64=TRUE -DPLATFORM=hifive -DMCS=TRUE"
       }
